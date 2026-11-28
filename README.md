@@ -158,3 +158,4 @@ trading opportunity, risk assessment.
 - Trading setups are education only. Recommending specific trades to others may need SEBI
   registration; check before sharing this with anyone.
 - Tested with synthetic data only; live NSE/Yahoo access has not been verified.
+# indian-stock-analyzer
