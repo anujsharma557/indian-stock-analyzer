@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian Stock Analyzer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <h1>Indian Stock Analyzer</h1>
+    <nav class="nav" aria-label="Pages">
+      <a href="/" aria-current="page">Stock ranking</a>
+      <a href="/market">Market report</a>
+    </nav>
+    <p id="meta" class="meta">Loading…</p>
+  </div>
+</header>
+
+<div class="controls-bar">
+  <div class="wrap controls">
+    <div class="seg" id="profiles" role="group" aria-label="Ranking style"></div>
+    <div class="filters">
+      <label>Show
+        <select id="count">
+          <option value="5">Top 5</option>
+          <option value="10">Top 10</option>
+          <option value="20">Top 20</option>
+          <option value="all">All</option>
+        </select>
+      </label>
+      <label>Sector
+        <select id="sector"><option value="">All sectors</option></select>
+      </label>
+      <label class="search">
+        <span class="sr">Search companies</span>
+        <input id="search" type="search" placeholder="Search name or symbol" autocomplete="off">
+      </label>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="style-note" aria-live="polite">
+    <p id="profile-desc"></p>
+    <div id="weights" class="weights"></div>
+  </section>
+
+  <div id="status" class="status" role="status"></div>
+
+  <div class="table-wrap">
+    <table id="table">
+      <thead>
+        <tr>
+          <th scope="col" class="rank" data-sort="rank"><button type="button">#</button></th>
+          <th scope="col" class="company-h">Company</th>
+          <th scope="col" class="total-h">Score</th>
+          <th scope="col" class="cat" data-sort="growth"><button type="button">Growth</button></th>
+          <th scope="col" class="cat" data-sort="health"><button type="button">Health</button></th>
+          <th scope="col" class="cat" data-sort="efficiency"><button type="button">Efficiency</button></th>
+          <th scope="col" class="cat" data-sort="ownership"><button type="button">Holding</button></th>
+          <th scope="col" class="cat" data-sort="valuation"><button type="button">Valuation</button></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <details id="skipped" class="skipped" hidden>
+    <summary id="skipped-summary"></summary>
+    <p id="skipped-list"></p>
+  </details>
+</main>
+
+<footer class="wrap disclaimer">
+  <p id="disclaimer"></p>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

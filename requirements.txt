@@ -1,0 +1,6 @@
+sqlalchemy>=2.0
+yfinance
+fastapi
+uvicorn
+# Only needed to run the web app's tests:
+# httpx

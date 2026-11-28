@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Market Report</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <h1>Daily Market Report</h1>
+    <nav class="nav" aria-label="Pages">
+      <a href="/">Stock ranking</a>
+      <a href="/market" aria-current="page">Market report</a>
+    </nav>
+    <p id="meta" class="meta">Loading…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="m-actions">
+    <button type="button" id="refresh" class="btn">Refresh data</button>
+    <span id="status" class="status" role="status"></span>
+  </div>
+  <section id="headline" class="m-headline" aria-live="polite"></section>
+  <div id="sections"></div>
+</main>
+
+<footer class="wrap disclaimer"><p id="disclaimer"></p></footer>
+<script src="/static/market.js"></script>
+</body>
+</html>
